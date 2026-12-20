@@ -1,0 +1,9 @@
+[alias]
+format = "fmt --all"
+lint = "clippy"
+view = "run -- --view"
+
+
+[env]
+#RUST_BACKTRACE="1"
+RUST_BACKTRACE="full"
